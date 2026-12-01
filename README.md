@@ -1,19 +1,68 @@
-<h1 align="center">Hi 👋, I'm Elrybi</h1>
-<h3 align="center">Full-Stack Web Developer, System Administrator & Network Engineer from Indonesia</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=elrybi&label=Profile%20views&color=0e75b6&style=flat" alt="elrybi" /> </p>
+# Hi 👋, I'm Alfian Afandi (`Elrybi`)
+### Full-Spectrum Developer • System Administrator • Network Engineer
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=elrybi" alt="elrybi" /></a> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-alfian.tjuatja.web.id-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alfian.tjuatja.web.id/)
+[![GitHub](https://img.shields.io/badge/GitHub-Elrybi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Elrybi)
+![Profile Views](https://komarev.com/ghpvc/?username=elrybi&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🔭 **Currently building:** Enterprise web applications, industrial IoT/SCADA telemetry systems, and self-hosted infrastructure.
+- 🛠️ **Core focus:** Bridging full-stack software engineering (**React / Next.js / TypeScript / Node.js**) with enterprise IT operations (**Linux Servers, Docker, MikroTik Routing & Security**).
+- 🌐 **Full portfolio & case studies:** [alfian.tjuatja.web.id](https://alfian.tjuatja.web.id/)
+- ⚡ **Fun fact:** Equally comfortable debugging TypeScript/Prisma APIs and configuring multi-WAN MikroTik failover routers.
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Tech Stack | Highlights |
+| :--- | :--- | :--- |
+| **[Industrial CFM & Gas SCADA Monitor](https://alfian.tjuatja.web.id/)** | `Hono` `React 19` `TypeScript` `SQLite` `Modbus TCP` | Real-time industrial flow telemetry polling, encrypted audit logs, and automated A4 PDF energy audit reporting. |
+| **[Sistem Informasi Posyandu (SIP)](https://alfian.tjuatja.web.id/)** | `Next.js` `TypeScript` `Tailwind CSS` `Prisma` | End-to-end maternal & child health management, anthropometric calculations, inventory tracking, and offline PWA sync. |
+| **[AUTO PRO Service & Performance](https://alfian.tjuatja.web.id/)** | `React 19` `Vite` `TypeScript` `Tailwind v4` | High-performance automotive service platform with bilingual UI, interactive before-after modules, and OWASP security hardening. |
+| **[Enterprise Infrastructure & DevOps](https://alfian.tjuatja.web.id/)** | `MikroTik` `Linux` `Docker` `Nginx` `Nextcloud` | Dual-WAN PCC load balancing, enterprise firewall/anti-spam filtering, containerized helpdesk ticketing, and private cloud storage. |
+
+---
+
+### 🛠️ Tech Stack & Infrastructure
+
+**Frontend & Full-Stack Web**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&perline=8" alt="Frontend Stack" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+**Backend, Systems & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,py,cpp,postgres,mysql,sqlite,mongodb&perline=8" alt="Backend and Database Stack" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
+  <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
+  <img src="https://img.shields.io/badge/Modbus_TCP%2FIP-00599C?style=flat-square&logo=modbus&logoColor=white" alt="Modbus" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=elrybi&show_icons=true&locale=en&layout=compact" alt="elrybi" /></p>
+**OS, Networking & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,arch,ubuntu,docker,nginx,git&perline=8" alt="DevOps and OS Stack" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/MikroTik_RouterOS-293239?style=flat-square&logo=mikrotik&logoColor=white" alt="MikroTik" />
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white" alt="Nextcloud" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=elrybi&show_icons=true&locale=en" alt="elrybi" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=elrybi&" alt="elrybi" /></p>
+### 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Elrybi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
